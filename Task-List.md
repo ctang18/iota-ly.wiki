@@ -8,3 +8,4 @@
 - [ ] Implement [nodemon](https://www.npmjs.com/package/nodemon)
 - [ ] Login test
 - [ ] Register test
+- [ ] Edit start script to include gulp (?)
