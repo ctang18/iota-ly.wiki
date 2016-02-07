@@ -9,3 +9,4 @@
 - [ ] Login test
 - [ ] Register test
 - [ ] Edit start script to include gulp (?)
+- [ ] Setup config file to use different settings based on environment (dev,test,prod)
