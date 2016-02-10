@@ -1,9 +1,9 @@
 - [x] Change references of 'username' to 'email'
-- [ ] Implement Server-side validation of login and register post requests
-- [ ] Display server-side login and register errors on client-side
+- [x] Implement Server-side validation of login and register post requests
+- [x] Display server-side login and register errors on client-side
 - [x] Implement delete iota API function
 - [ ] Delete client-old folder
-- [ ] Delete server-old folder
+- [x] Delete server-old folder
 - [ ] Redesign old content model to use callbacks instead of promises (?)
 - [ ] Implement [nodemon](https://www.npmjs.com/package/nodemon)
 - [x] Login test
